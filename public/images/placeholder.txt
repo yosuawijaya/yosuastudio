@@ -1,0 +1,31 @@
+# 📁 Tempatkan Gambar Anda Di Sini
+
+## Gambar yang Dibutuhkan:
+
+### 1. Foto Profil (About Page)
+- **File**: profile.jpg
+- **Ukuran**: 400x400px
+- **Deskripsi**: Foto profil profesional
+
+### 2. Gambar Project (Projects Page)
+- **File**: smp-st-rafael.jpg (Website Sekolah SMP Katolik St. Rafael, Manado)
+- **File**: absensi-smp-st-rafael.jpg (Website Absensi SMP Katolik St. Rafael, Manado)  
+- **File**: gereja-hati-kudus.jpg (Website Gereja Katolik Hati Kudus Yesus, Palasari)
+- **Ukuran**: 600x400px untuk semua
+
+### 3. Background Hero (Optional)
+- **File**: hero-bg.jpg
+- **Ukuran**: 1920x1080px
+
+## 📝 Instruksi:
+1. Ganti file ini dengan gambar Anda
+2. Pastikan nama file sesuai dengan yang tercantum
+3. Simpan dengan format JPG atau PNG
+4. Refresh browser untuk melihat perubahan
+
+## 🎨 Tips:
+- Gunakan gambar berkualitas tinggi
+- Pastikan gambar sesuai dengan tema dark mode
+- Optimasi ukuran file untuk performa yang baik
+
+
